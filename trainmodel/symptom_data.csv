@@ -1,0 +1,16 @@
+symptoms,doctor
+"cough, fever, cold",General Physician
+"chest pain, palpitations, breathlessness",Cardiologist
+"toothache, gum pain, cavity",Dentist
+"rash, itching, skin allergy",Dermatologist
+"dizziness, headache, nausea",Neurologist
+"abdominal pain, vomiting, digestion issues",Gastroenterologist
+"joint pain, swelling, stiffness",Orthopedist
+"eye pain, blurry vision, redness",Ophthalmologist
+"sore throat, runny nose, sneezing",General Physician
+"back pain, lower back stiffness",Orthopedist
+"diarrhea, stomach cramps, dehydration",Gastroenterologist
+"high blood pressure, irregular heartbeat",Cardiologist
+"dry skin, redness, acne",Dermatologist
+"migraine, light sensitivity",Neurologist
+"bleeding gums, sensitive teeth",Dentist
